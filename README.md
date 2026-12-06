@@ -4,7 +4,7 @@
 
 I build practical software, experiment with real-world engineering problems, and explore the intersection of software engineering, AI reliability, and open source.
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](https://github.com/mahir23873) · [Email](YOUR_EMAIL)
+[LinkedIn]((in/mahir23)) · [GitHub](https://github.com/mahir23873) ·
 
 ---
 
