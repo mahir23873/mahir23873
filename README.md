@@ -1,86 +1,88 @@
-# Hey, I'm Mahir 👋
+Hey, I'm Mahir 👋
 
-### Computer Engineering Student | Software Developer | Open-Source Contributor
+Computer Engineering Student | Software Developer | Open-Source Contributor
 
-I build practical software, experiment with real-world engineering problems, and explore the intersection of software engineering, AI reliability, and open source.
+Curious about how things work. Driven to build things that solve problems. I learn by turning ideas into implementations, experimenting with different approaches, and figuring out why things break. Exploring software engineering, AI reliability, backend systems, and open source.
 
-[LinkedIn]((in/mahir23)) · [GitHub](https://github.com/mahir23873) ·
+[LinkedIn]((https://www.linkedin.com/in/mahir23)) · [GitHub](https://github.com/mahir23873) ·
 
 ---
 
-## 🚀 Featured Projects
+🚀 Featured Projects
 
-I believe in learning by building. Here are some things I've been working on.
+I turn curiosity into working implementations, experimenting with real-world problems and exploring how things work under the hood.
 
-### 🛡️ Incident_Guard
-**Making LLM outputs more reliable.**
+🛡️ Incident_Guard
 
-A Python-based information extraction tool that uses a local LLM (Ollama) to extract incident details and validates the resulting data using Pydantic.
+Exploring reliability in LLM-powered systems.
 
-- Structured JSON extraction
-- Missing and invalid field detection
-- Validation of potentially hallucinated information
+Built a Python tool that extracts incident details using a local LLM (Ollama) and validates structured outputs with Pydantic.
 
-[View Repository](https://github.com/mahir23873/Incident_Guard)
+- Structured JSON extraction and validation
+- Detection of missing and invalid fields
+- Checks for potentially hallucinated data
 
-### ⚡ mini-harness
-**Measuring software performance through experimentation.**
+"Explore Repository" (https://github.com/mahir23873/Incident_Guard)
 
-A Python benchmarking tool that repeatedly measures program execution time and records machine details.
+⚡ mini-harness
+
+Investigating what affects program performance.
+
+Built a Python benchmarking tool to measure repeated executions, capture machine details, and analyze performance variations.
 
 - Execution-time measurement
 - Mean, spread and standard deviation
-- JSON-based reporting
+- Structured JSON reporting
 
-[View Repository](https://github.com/mahir23873/mini-harness)
+"Explore Repository" (https://github.com/mahir23873/mini-harness)
 
-### 🛒 E-commerce Web Application
-**Building responsive web experiences.**
+🛒 E-commerce Web Application
 
-An e-commerce landing page built with React components, Tailwind CSS and Next.js, deployed on Vercel.
+Turning frontend ideas into deployed applications.
 
-[View Repository](https://github.com/mahir23873/e-commerce-web-app-development)
+Built an e-commerce landing page using React components, Tailwind CSS and Next.js, deployed on Vercel.
 
----
+- Component-based development
+- Responsive UI styling
+- Deployment with Vercel
 
-## 🌱 Open Source
-
-Currently exploring and contributing to **Meshery**, an open-source cloud-native engineering platform.
-
-Interested in:
-- Understanding large codebases.
-- Improving developer documentation.
-- Learning collaborative Git workflows.
-- Working with real-world software engineering teams.
-
-[Explore my GitHub activity](https://github.com/mahir23873)
+"Explore Repository" (https://github.com/mahir23873/e-commerce-web-app-development)
 
 ---
 
-## 🧰 Tech Stack
+🌍 Open Source & Collaboration
 
-**Languages & Programming**
+I enjoy stepping beyond my own projects to explore how real-world software is built, maintained, and improved.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+I'm actively exploring open-source codebases, learning from experienced developers, collaborating with peers, and contributing wherever I can make a meaningful impact.
 
-**Frontend Development**
+What drives me:
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+- 🔍 Exploring large codebases and understanding how things work under the hood.
+- 🛠️ Turning issues into practical fixes and improvements.
+- 🤝 Learning through collaboration, code reviews, and feedback from experienced contributors.
+- 🌱 Making meaningful contributions while growing as an engineer.
 
-**AI & Data Validation**
+My goal: Learn by contributing, grow through collaboration, and leave every project a little better than I found it.
 
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
+---
+🧰 Tech Stack
 
-**Tools & Workflow**
+💻 Languages
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp" />
+</p>🧠 LLM Engineering & Structured Data
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ollama" />
+</p>
+- Pydantic
+- JSON🛠️ Tools & Workflow
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,vercel" />
+</p>
 
 ---
 
@@ -94,14 +96,22 @@ Interested in:
 
 ---
 
-## 📊 GitHub Activity
+---
 
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=mahir23873&theme=github-compact&hide_border=true)
+🔭 Currently Building & Advancing
+
+- 🧠 Engineering reliable Large Language Model applications and structured data validation.
+- ⚙️ Developing backend systems with a focus on scalability and performance.
+- 🧩 Strengthening problem-solving through Data Structures and Algorithms.
+- 🌍 Contributing to open-source software and collaborating with developers.
+- 🏗️ Applying software design principles and understanding system architecture.
 
 ---
 
-## 🤝 Let's Connect
+🤝 Let's Connect
 
-I'm interested in building meaningful software, collaborating on open-source projects, and learning from other developers.
+I'm always ready to take on meaningful engineering challenges, collaborate with developers and contribute to projects that make a difference.
 
-**Have an interesting engineering problem? Let's connect.**
+I believe great software is built through shared knowledge, thoughtful collaboration, and consistent contributions.
+
+Let's build, learn, and make open source better together.
