@@ -4,7 +4,7 @@ Computer Engineering Student | Software Developer | Open-Source Contributor
 
 Curious about how things work. Driven to build things that solve problems. I learn by turning ideas into implementations, experimenting with different approaches, and figuring out why things break. Exploring software engineering, AI reliability, backend systems, and open source.
 
-[LinkedIn]((https://www.linkedin.com/in/mahir23)) · [GitHub](https://github.com/mahir23873) ·
+[LinkedIn](https://www.linkedin.com/in/mahir23) 
 
 ---
 
@@ -66,6 +66,7 @@ What drives me:
 My goal: Learn by contributing, grow through collaboration, and leave every project a little better than I found it.
 
 ---
+
 🧰 Tech Stack
 
 💻 Languages
