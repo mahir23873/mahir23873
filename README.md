@@ -71,29 +71,23 @@ My goal: Learn by contributing, grow through collaboration, and leave every proj
 
 💻 Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp" />
-</p>🧠 LLM Engineering & Structured Data
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp" height="60" />
+</p>🧠 LLM Engineering & Data Validation
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ollama" />
+<p align="left">
+  <img src="https://cdn.simpleicons.org/ollama/000000" width="60" height="60" alt="Ollama" />
+  <img src="https://cdn.simpleicons.org/pydantic/E92063" width="60" height="60" alt="Pydantic" />
+  <img src="https://cdn.simpleicons.org/json/000000" width="60" height="60" alt="JSON" />
+</p>🛠️ Tools & Workflow
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,vercel" height="60" />
+</p>🖥️ Operating Systems
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=windows,ubuntu" height="60" />
 </p>
-- Pydantic
-- JSON🛠️ Tools & Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,vercel" />
-</p>
-
----
-
-## 🔭 Currently Exploring
-
-- AI/ML and LLM reliability
-- Backend engineering and scalable systems
-- Data Structures & Algorithms
-- Open-source software development
-- Software design and system fundamentals
 
 ---
 
