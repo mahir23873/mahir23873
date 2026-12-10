@@ -2,11 +2,16 @@
 
 # Hey, I'm Mahir 👋
 
-**Computer Engineering Student • Software Developer • Open-Source Contributor**
+**Computer Engineering Student • Open-Source Contributor**
 
-Curious about how things work and driven to build software that solves real problems. I learn by turning ideas into implementations, experimenting with different approaches, and figuring out why things break. Currently exploring software engineering, AI reliability, backend systems, and open source.
+My first merged pull request in a cloud-native repository started as a 3-line documentation fix—and turned into a crash course in interactive rebasing, DCO sign-offs, clearing 13 GB of stalled Git packfiles in Codespaces, and debugging token scopes to pass CI merge gates. 
+
+That's how I like to learn: pick a real issue, understand the reasoning behind every step, and leave the codebase cleaner than I found it. Currently exploring cloud-native tooling, AI reliability, and backend systems while preparing for **LFX Mentorship**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahir23)
+
+</div>
+
 
 </div>
 
@@ -84,7 +89,7 @@ Curious about how things work and driven to build software that solves real prob
     </td>
   </tr>
 </table>
-
+---
     
 ### 🔭 Currently Building & Advancing
 
