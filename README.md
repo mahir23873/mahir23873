@@ -11,36 +11,81 @@ Curious about how things work and driven to build software that solves real prob
 </div>
 
 ---
-
 ### 🧰 Tech Stack
 
+#### 💻 Languages
 <table>
   <tr>
-    <td align="center" width="50%">
-      <h4>💻 Languages</h4>
-      <img src="https://skillicons.dev/icons?i=python,cpp" height="50" />
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /><br/>
+      <sub><b>Python</b></sub>
     </td>
-    <td align="center" width="50%">
-      <h4>🧠 LLM Engineering & Data Validation</h4>
-      <img src="https://cdn.simpleicons.org/ollama/000000" width="50" height="50" alt="Ollama" />&nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/pydantic/E92063" width="50" height="50" alt="Pydantic" />&nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/json/000000" width="50" height="50" alt="JSON" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <h4>🛠️ Tools & Workflow</h4>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,vercel" height="50" />
-    </td>
-    <td align="center" width="50%">
-      <h4>🖥️ Operating Systems</h4>
-      <img src="https://skillicons.dev/icons?i=windows,ubuntu" height="50" />
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" /><br/>
+      <sub><b>C++</b></sub>
     </td>
   </tr>
 </table>
 
----
+#### 🧠 LLM Engineering & Data Validation
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.simpleicons.org/ollama/000000" width="48" height="48" alt="Ollama" /><br/>
+      <sub><b>Ollama</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.simpleicons.org/pydantic/E92063" width="48" height="48" alt="Pydantic" /><br/>
+      <sub><b>Pydantic</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.simpleicons.org/json/000000" width="48" height="48" alt="JSON" /><br/>
+      <sub><b>JSON</b></sub>
+    </td>
+  </tr>
+</table>
 
+#### 🛠️ Tools & Workflow
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /><br/>
+      <sub><b>Git</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /><br/>
+      <sub><b>GitHub</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /><br/>
+      <sub><b>VS Code</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" height="48" alt="Jupyter Notebook" /><br/>
+      <sub><b>Jupyter Notebook</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" /><br/>
+      <sub><b>Vercel</b></sub>
+    </td>
+  </tr>
+</table>
+
+#### 🖥️ Operating Systems
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=windows" width="48" height="48" alt="Windows" /><br/>
+      <sub><b>Windows</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="Ubuntu" /><br/>
+      <sub><b>Ubuntu</b></sub>
+    </td>
+  </tr>
+</table>
+
+    
 ### 🔭 Currently Building & Advancing
 
 - 🧠 **AI Reliability:** Engineering dependable Large Language Model applications with strict structured data validation.
