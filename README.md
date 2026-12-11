@@ -110,18 +110,6 @@ I enjoy stepping beyond my own repositories to explore how real-world software i
 - 🤝 **Peer Learning:** Growing through thoughtful code reviews, feedback, and collaboration with experienced maintainers.
 - 🌱 **Lasting Impact:** Leaving every codebase a little cleaner and better documented than I found it.
 
-- ### 🌍 Open Source & How I Ship
-
-I don't just read codebases—I step into active repositories, read `CONTRIBUTING.md` first, and push changes all the way through maintainer review and CI merge gates.
-
-```mermaid
-flowchart LR
-    A[🔍 Scoped Issue] --> B[🌿 Clean Branch]
-    B --> C[✍️ DCO Sign-off]
-    C --> D[🧪 CI & Lint Gates]
-    D --> E[🚀 Merged PR]
-
-
 ---
 
 <div align="center">
