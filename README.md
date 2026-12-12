@@ -22,7 +22,7 @@
 
 ## About Me
 
-I'm a Computer Engineering student interested in how software is built, maintained, and improved in real-world environments.
+I'm a second year Computer Engineering student interested in how software is built, maintained, and improved in real-world environments.
 
 Open source is an important part of that journey. I enjoy exploring unfamiliar codebases, understanding existing design decisions, working through issues, and contributing improvements that make a difference.
 
