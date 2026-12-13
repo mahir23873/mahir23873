@@ -48,6 +48,10 @@ My approach to open source is simple: understand the problem before attempting t
 This contribution gave me practical experience with the collaboration and maintenance workflows involved in contributing to an established open-source project.
 
 ---
+## Layer5 Badges
+
+- [**First Design**](https://cloud.meshery.io/user/864fb76f-8cef-4c90-a970-acc598b874b0?tab=badges&badge=first-design) — Earned on Layer5 Cloud for your first design contribution.
+- 
 
 ## Projects
 
