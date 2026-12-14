@@ -50,8 +50,9 @@ This contribution gave me practical experience with the collaboration and mainte
 ---
 ## Layer5 Badges
 
-- <img width="2382" height="3369" alt="Mahir_first-design" src="https://github.com/user-attachments/assets/39c98e87-f6de-47c0-b36b-abde7f25af8a" />
- [**First Design**](https://cloud.meshery.io/user/864fb76f-8cef-4c90-a970-acc598b874b0?tab=badges&badge=first-design) — Earned on Layer5 Cloud for your first design contribution.
+| <a href="https://cloud.meshery.io/user/864fb76f-8cef-4c90-a970-acc598b874b0?tab=badges&badge=first-design"><img width="85" alt="Mahir_first-design" src="https://github.com/user-attachments/assets/39c98e87-f6de-47c0-b36b-abde7f25af8a" /></a> |
+| :---: |
+| [**Design Pioneer**](https://cloud.meshery.io/user/864fb76f-8cef-4c90-a970-acc598b874b0?tab=badges&badge=first-design)
   
 ## Projects
 
