@@ -77,6 +77,7 @@ A Python-based validation layer that examines structured information extracted b
 ---
 
 ## Tech Stack
+## Tech Stack
 
 <table>
 <tr>
@@ -89,7 +90,7 @@ A Python-based validation layer that examines structured information extracted b
 <strong>C++</strong>
 </td>
 <td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=ollama" width="42" alt="Ollama"/><br/>
+<img src="https://cdn.simpleicons.org/ollama/000000" width="42" alt="Ollama"/><br/>
 <strong>Ollama</strong>
 </td>
 <td align="center" width="120">
@@ -115,11 +116,11 @@ A Python-based validation layer that examines structured information extracted b
 <strong>VS Code</strong>
 </td>
 <td align="center">
-<img src="https://skillicons.dev/icons?i=jupyter" width="42" alt="Jupyter"/><br/>
-<strong>Jupyter</strong>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="42" alt="Jupyter"/><br/>
+<strong>Jupyter Notebook </strong>
 </td>
 <td align="center">
-<img src="https://skillicons.dev/icons?i=pytest" width="42" alt="Pytest"/><br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="42" alt="Pytest"/><br/>
 <strong>Pytest</strong>
 </td>
 </tr>
@@ -136,6 +137,8 @@ A Python-based validation layer that examines structured information extracted b
 </table>
 
 ---
+
+
 
 ## Currently Exploring
 
