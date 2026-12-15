@@ -1,113 +1,158 @@
-
 <div align="center">
 
-# Mahir Sayyed
+# Hey... I'm Mahir 👋
 
 ### Computer Engineering Student | Open-Source Contributor
 
-*Building, understanding, and contributing to software that matters.*
+**I don't just want to understand how software works. I want to contribute to how it gets better.**
+
+I learn by exploring real codebases, understanding the reasoning behind existing implementations, and making changes I can stand behind.
 
 <br/>
 
 <a href="https://www.linkedin.com/in/mahir23">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/mahir23873">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 </div>
 
 ---
 
-## About Me
-
-I'm a second year Computer Engineering student interested in how software is built, maintained, and improved in real-world environments.
-
-Open source is an important part of that journey. I enjoy exploring unfamiliar codebases, understanding existing design decisions, working through issues, and contributing improvements that make a difference.
-
-I also explore AI reliability, particularly how to make LLM-generated outputs more structured, predictable, and verifiable.
-
-I prefer learning through implementation, testing assumptions, receiving feedback, and improving through collaboration.
-
----
-
 ## Open Source Contributions
 
-My approach to open source is simple: understand the problem before attempting to solve it.
+I believe a good contribution starts before writing code: understanding the issue, respecting its scope, and knowing exactly what a change affects.
 
-**Meshery — Merged Contribution**
+**Contribution 01 — Merged**
 
 [PR #24914](https://github.com/meshery/meshery/pull/24914)
 
-- Fixed image source URLs in the Docker Extension README.
-- Updated the GitHub Actions workflow badge.
-- Corrected HTML nesting.
-- Worked through DCO sign-offs, interactive rebasing, and repository contribution checks.
+- Corrected image source URLs and a GitHub Actions badge in documentation.
+- Fixed invalid HTML nesting.
+- Worked through DCO sign-offs, interactive rebasing, CI checks, and maintainer feedback.
 
-This contribution gave me practical experience with the collaboration and maintenance workflows involved in contributing to an established open-source project.
+**Contribution 02 — Awaiting Review**
+
+[PR #25551](https://github.com/meshery/meshery/pull/25551)
+
+- Corrected documentation wording and an additional issue identified during review.
+- Kept the changes within the assigned scope.
+- Inspected automated commits instead of blindly accepting their changes.
+- Used signed commits, backup branches, and safer Git push operations.
+
+Both contributions reinforced an important lesson: **a correct change matters, but so does the discipline behind delivering it.**
 
 ---
-## Layer5 Badges
 
-| <a href="https://cloud.meshery.io/user/864fb76f-8cef-4c90-a970-acc598b874b0?tab=badges&badge=first-design"><img width="85" alt="Mahir_first-design" src="https://github.com/user-attachments/assets/39c98e87-f6de-47c0-b36b-abde7f25af8a" /></a> |
-| :---: |
-| [**Design Pioneer**](https://cloud.meshery.io/user/864fb76f-8cef-4c90-a970-acc598b874b0?tab=badges&badge=first-design)
-  
+## Community Recognition
+
+<div align="center">
+
+<a href="https://cloud.meshery.io/user/864fb76f-8cef-4c90-a970-acc598b874b0?tab=badges&badge=first-design">
+  <img width="100" src="https://github.com/user-attachments/assets/39c98e87-f6de-47c0-b36b-abde7f25af8a" alt="Design Pioneer Badge"/>
+</a>
+
+**Design Pioneer**
+
+</div>
+
+---
+
 ## Projects
 
 ### Incident_Guard
-[View Repository](https://github.com/mahir23873/Incident_Guard)
 
-A validation layer for LLM-generated structured data.
+[Repository](https://github.com/mahir23873/Incident_Guard)
 
-- Uses a locally running LLM through Ollama to extract information from incident reports.
-- Uses Pydantic to validate extracted JSON against a defined schema.
-- Detects missing fields, invalid values, and unexpected keys.
-- Includes synthetic test cases to examine unreliable model outputs.
+A Python-based validation layer that examines structured information extracted by LLMs from incident reports.
 
-**Technologies:** Python, Ollama, Pydantic, JSON, Pytest
+- Uses Ollama for local information extraction.
+- Validates model-generated JSON using Pydantic schemas.
+- Detects missing fields, invalid values, type mismatches, and unexpected keys.
+- Tests failure cases using synthetic incident reports and pytest.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mahir23873/Incident_Guard/main/incident-guard-overview.png.png" width="460" alt="Incident Guard Architecture Overview"/>
+</div>
 
 ---
 
-## Technologies & Tools
+## Tech Stack
 
-**Programming**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,cpp" alt="Python and C++"/>
-
-**AI & Data Validation**
-<br/>
-<img src="https://skillicons.dev/icons?i=ollama" alt="Ollama"/>
-<img src="https://cdn.simpleicons.org/pydantic/E92063" width="48" height="48" alt="Pydantic"/>
-<img src="https://cdn.simpleicons.org/json/000000" width="48" height="48" alt="JSON"/>
-
-**Development Workflow**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" alt="Git, GitHub, VS Code and Jupyter"/>
-
-**Environment**
-<br/>
-<img src="https://skillicons.dev/icons?i=windows,ubuntu" alt="Windows and Ubuntu"/>
+<table>
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=python" width="42" alt="Python"/><br/>
+<strong>Python</strong>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=cpp" width="42" alt="C++"/><br/>
+<strong>C++</strong>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=ollama" width="42" alt="Ollama"/><br/>
+<strong>Ollama</strong>
+</td>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/pydantic/E92063" width="42" alt="Pydantic"/><br/>
+<strong>Pydantic</strong>
+</td>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/json/000000" width="42" alt="JSON"/><br/>
+<strong>JSON</strong>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=git" width="42" alt="Git"/><br/>
+<strong>Git</strong>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/><br/>
+<strong>GitHub</strong>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=vscode" width="42" alt="VS Code"/><br/>
+<strong>VS Code</strong>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=jupyter" width="42" alt="Jupyter"/><br/>
+<strong>Jupyter</strong>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=pytest" width="42" alt="Pytest"/><br/>
+<strong>Pytest</strong>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=windows" width="42" alt="Windows"/><br/>
+<strong>Windows</strong>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=ubuntu" width="42" alt="Ubuntu"/><br/>
+<strong>Ubuntu</strong>
+</td>
+</tr>
+</table>
 
 ---
 
 ## Currently Exploring
 
-- **Open Source Development:** Understanding larger codebases, contributing fixes, and learning collaborative development workflows.
-- **AI Reliability:** Investigating validation, structured outputs, and failure detection in LLM applications.
-- **Software Engineering:** Strengthening programming fundamentals and learning how maintainable software is designed.
+- Open-source development and collaborative engineering.
+- Software supply-chain security and verifiable compliance.
+- Reliable testing and validation of AI-generated outputs.
 
 ---
 
 <div align="center">
 
-### Let's Build Something Meaningful.
+### Let's Connect
 
-Open to open-source collaboration, engineering discussions, and opportunities to learn through building.
+Open to meaningful open-source contributions, engineering discussions, and collaborative learning.
 
 <a href="https://www.linkedin.com/in/mahir23">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
 </a>
 
 </div>
