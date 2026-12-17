@@ -4,9 +4,9 @@
 
 ### Computer Engineering Student | Open-Source Contributor
 
-**I don't just want to understand how software works. I want to contribute to how it gets better.**
+**I care about what happens beneath the surface—and about shipping changes that hold up under scrutiny.**
 
-I learn by exploring real codebases, understanding the reasoning behind existing implementations, and making changes I can stand behind.
+I learn by reading real codebases, tracing why things break or behave unexpectedly, and building software where assumptions are tested rather than taken on faith.
 
 <br/>
 
@@ -20,26 +20,25 @@ I learn by exploring real codebases, understanding the reasoning behind existing
 
 ## Open Source Contributions
 
-I believe a good contribution starts before writing code: understanding the issue, respecting its scope, and knowing exactly what a change affects.
+Whether I am working on an upstream repository, validating model outputs, or training vision models, the habit is the same: understand the mechanics first, keep changes tightly scoped, and verify every step.
 
-**Contribution 01 — Merged**
+**Meshery — Merged Pull Request**
 
 [PR #24914](https://github.com/meshery/meshery/pull/24914)
 
-- Corrected image source URLs and a GitHub Actions badge in documentation.
-- Fixed invalid HTML nesting.
-- Worked through DCO sign-offs, interactive rebasing, CI checks, and maintainer feedback.
+- Fixed image source URLs and updated a GitHub Actions workflow badge in the Docker Extension documentation.
+- Removed invalid HTML nesting (`<h3>` inside `<p>`).
+- Worked through DCO sign-offs, interactive rebasing, CI checks, and maintainer review feedback.
 
-**Contribution 02 — Awaiting Review**
+**Meshery — Pull Request Under Review**
 
 [PR #25551](https://github.com/meshery/meshery/pull/25551)
 
-- Corrected documentation wording and an additional issue identified during review.
-- Kept the changes within the assigned scope.
-- Inspected automated commits instead of blindly accepting their changes.
-- Used signed commits, backup branches, and safer Git push operations.
+- Refined documentation wording and addressed an additional issue caught during review while keeping changes inside the assigned scope.
+- Inspected automated commits line by line instead of accepting generated edits blindly.
+- Used signed commits, backup branches, and safer push practices (`--force-with-lease`).
 
-Both contributions reinforced an important lesson: **a correct change matters, but so does the discipline behind delivering it.**
+These pull requests reinforced a practical baseline: **getting the change right matters, and the discipline used to deliver it matters just as much.**
 
 ---
 
@@ -59,6 +58,16 @@ Both contributions reinforced an important lesson: **a correct change matters, b
 
 ## Projects
 
+### Vision Intelligence Lab
+
+[Repository](https://github.com/mahir23873/vision-intelligence-lab)
+
+A research-driven, hands-on deep learning and computer vision workspace focused on how visual models work internally—starting with image classification and expanding progressively rather than jumping straight to black-box tutorials.
+
+- Connects mathematical formulations and model architectures with direct implementations and controlled experiments.
+- Covers core ML/DL foundations, CNNs, transfer learning, attention mechanisms, Vision Transformers (ViTs), and Mamba in vision.
+- Pairs experiments, comparisons, and visualizations with documented findings and an interactive image-classification application built in public.
+
 ### Incident_Guard
 
 [Repository](https://github.com/mahir23873/Incident_Guard)
@@ -77,7 +86,6 @@ A Python-based validation layer that examines structured information extracted b
 ---
 
 ## Tech Stack
-## Tech Stack
 
 <table>
 <tr>
@@ -90,9 +98,19 @@ A Python-based validation layer that examines structured information extracted b
 <strong>C++</strong>
 </td>
 <td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="42" alt="PyTorch"/><br/>
+<strong>PyTorch</strong>
+</td>
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="42" alt="NumPy"/><br/>
+<strong>NumPy</strong>
+</td>
+<td align="center" width="120">
 <img src="https://cdn.simpleicons.org/ollama/000000" width="42" alt="Ollama"/><br/>
 <strong>Ollama</strong>
 </td>
+</tr>
+<tr>
 <td align="center" width="120">
 <img src="https://cdn.simpleicons.org/pydantic/E92063" width="42" alt="Pydantic"/><br/>
 <strong>Pydantic</strong>
@@ -101,35 +119,33 @@ A Python-based validation layer that examines structured information extracted b
 <img src="https://cdn.simpleicons.org/json/000000" width="42" alt="JSON"/><br/>
 <strong>JSON</strong>
 </td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=git" width="42" alt="Git"/><br/>
-<strong>Git</strong>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/><br/>
-<strong>GitHub</strong>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=vscode" width="42" alt="VS Code"/><br/>
-<strong>VS Code</strong>
-</td>
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="42" alt="Jupyter"/><br/>
-<strong>Jupyter Notebook </strong>
-</td>
-<td align="center">
+<td align="center" width="120">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="42" alt="Pytest"/><br/>
 <strong>Pytest</strong>
 </td>
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="42" alt="Jupyter Notebook"/><br/>
+<strong>Jupyter Notebook</strong>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=git" width="42" alt="Git"/><br/>
+<strong>Git</strong>
+</td>
 </tr>
 <tr>
-<td align="center">
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/><br/>
+<strong>GitHub</strong>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=vscode" width="42" alt="VS Code"/><br/>
+<strong>VS Code</strong>
+</td>
+<td align="center" width="120">
 <img src="https://skillicons.dev/icons?i=windows" width="42" alt="Windows"/><br/>
 <strong>Windows</strong>
 </td>
-<td align="center">
+<td align="center" width="120">
 <img src="https://skillicons.dev/icons?i=ubuntu" width="42" alt="Ubuntu"/><br/>
 <strong>Ubuntu</strong>
 </td>
@@ -138,13 +154,11 @@ A Python-based validation layer that examines structured information extracted b
 
 ---
 
-
-
 ## Currently Exploring
 
-- Open-source development and collaborative engineering.
-- Software supply-chain security and verifiable compliance.
-- Reliable testing and validation of AI-generated outputs.
+- Understanding model internals, mathematical foundations, and architecture trade-offs in computer vision rather than relying on black-box calls.
+- Building strict schema validation, failure detection, and repeatable testing around probabilistic AI outputs.
+- Collaborating in open-source repositories with clean Git discipline, scoped changes, and transparent documentation.
 
 ---
 
