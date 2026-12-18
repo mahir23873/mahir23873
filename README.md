@@ -30,7 +30,7 @@ Whether I am working on an upstream repository, validating model outputs, or tra
 - Removed invalid HTML nesting (`<h3>` inside `<p>`).
 - Worked through DCO sign-offs, interactive rebasing, CI checks, and maintainer review feedback.
 
-**Meshery — Pull Request Under Review**
+**Meshery — Merged Pull Request**
 
 [PR #25551](https://github.com/meshery/meshery/pull/25551)
 
