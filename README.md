@@ -88,68 +88,60 @@ A Python-based validation layer that examines structured information extracted b
 ## Tech Stack
 
 <table>
-<tr>
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=python" width="42" alt="Python"/><br/>
-<strong>Python</strong>
-</td>
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=cpp" width="42" alt="C++"/><br/>
-<strong>C++</strong>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="42" alt="PyTorch"/><br/>
-<strong>PyTorch</strong>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="42" alt="NumPy"/><br/>
-<strong>NumPy</strong>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/ollama/000000" width="42" alt="Ollama"/><br/>
-<strong>Ollama</strong>
-</td>
-</tr>
-<tr>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/pydantic/E92063" width="42" alt="Pydantic"/><br/>
-<strong>Pydantic</strong>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.simpleicons.org/json/000000" width="42" alt="JSON"/><br/>
-<strong>JSON</strong>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="42" alt="Pytest"/><br/>
-<strong>Pytest</strong>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="42" alt="Jupyter Notebook"/><br/>
-<strong>Jupyter Notebook</strong>
-</td>
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=git" width="42" alt="Git"/><br/>
-<strong>Git</strong>
-</td>
-</tr>
-<tr>
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/><br/>
-<strong>GitHub</strong>
-</td>
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=vscode" width="42" alt="VS Code"/><br/>
-<strong>VS Code</strong>
-</td>
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=windows" width="42" alt="Windows"/><br/>
-<strong>Windows</strong>
-</td>
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=ubuntu" width="42" alt="Ubuntu"/><br/>
-<strong>Ubuntu</strong>
-</td>
-</tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=python" width="42" alt="Python"/><br/>
+      <strong>Python</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=cpp" width="42" alt="C++"/><br/>
+      <strong>C++</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/ollama/000000" width="42" alt="Ollama"/><br/>
+      <strong>Ollama</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/pydantic/E92063" width="42" alt="Pydantic"/><br/>
+      <strong>Pydantic</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/json/000000" width="42" alt="JSON"/><br/>
+      <strong>JSON</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="42" alt="Pytest"/><br/>
+      <strong>Pytest</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="42" alt="Jupyter Notebook"/><br/>
+      <strong>Jupyter Notebook</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=git" width="42" alt="Git"/><br/>
+      <strong>Git</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/><br/>
+      <strong>GitHub</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=vscode" width="42" alt="VS Code"/><br/>
+      <strong>VS Code</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=windows" width="42" alt="Windows"/><br/>
+      <strong>Windows</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=ubuntu" width="42" alt="Ubuntu"/><br/>
+      <strong>Ubuntu</strong>
+    </td>
+  </tr>
 </table>
 
 ---
