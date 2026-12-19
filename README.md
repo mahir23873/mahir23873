@@ -71,6 +71,7 @@ A research-driven, hands-on deep learning and computer vision workspace focused 
 <div align="center">
   <img width="460"  alt="Vision Intelligence Lab Roadmap" src="https://github.com/user-attachments/assets/c2c8ec33-0c42-42a8-bd76-b0e583e296ba" />
 </div>
+---
 
 ### Incident_Guard
 
