@@ -68,6 +68,10 @@ A research-driven, hands-on deep learning and computer vision workspace focused 
 - Covers core ML/DL foundations, CNNs, transfer learning, attention mechanisms, Vision Transformers (ViTs), and Mamba in vision.
 - Pairs experiments, comparisons, and visualizations with documented findings and an interactive image-classification application built in public.
 
+<div align="center">
+  <img width="460"  alt="Vision Intelligence Lab Roadmap" src="https://github.com/user-attachments/assets/c2c8ec33-0c42-42a8-bd76-b0e583e296ba" />
+</div>
+
 ### Incident_Guard
 
 [Repository](https://github.com/mahir23873/Incident_Guard)
