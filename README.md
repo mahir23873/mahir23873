@@ -6,7 +6,7 @@ Development in progress.....
 
 ---
 
-##Something to showcase 
+## Community Engagement 
 
 <div align="center">
 
