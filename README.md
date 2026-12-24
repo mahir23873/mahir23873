@@ -3,8 +3,9 @@ Learning to become a competent engineer.
   
 <div align="center">
 Development in progress.....
-<p>
+
 ---
+
 ##Something to showcase 
 
 <div align="center">
