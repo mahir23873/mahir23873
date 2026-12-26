@@ -1,8 +1,5 @@
 <div align="center">
-Learning to think and build like a competent engineer 
-  
-<div align="center">
-Development in progress.....
+Learning to think and build like a competent engineer.   
 
 ---
 
