@@ -1,5 +1,5 @@
 <div align="center">
-Learning to become a competent engineer.
+Learning to think and build like a competent engineer 
   
 <div align="center">
 Development in progress.....
