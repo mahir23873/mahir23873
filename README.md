@@ -1,9 +1,8 @@
 <div align="center">
-Learning to think and build like a competent engineer.   
+  <i>Learning to think and contribute like a competent engineer.</i>
+</div>
 
 ---
-
-## Exta-Curriculum  
 
 <div align="center">
 
