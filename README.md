@@ -1,3 +1,3 @@
 <div align="center">
-  <i>Learning to think and contribute like a competent engineer.</i>
+  <i>Developing an engineer's mindset by reading, understanding and implementing</i>
 </div>
